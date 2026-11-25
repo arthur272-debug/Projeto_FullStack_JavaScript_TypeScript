@@ -1,0 +1,1 @@
+// Aprendendo sobre Herança em JavaScript
