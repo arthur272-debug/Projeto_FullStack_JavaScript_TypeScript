@@ -4,19 +4,23 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta http-equiv="X-UA-Compatible" content="ie=edge" />
-    <title>Modelo</title>
+    <title>Validação de CPF</title>
     <link rel="stylesheet" href="./assets/css/style.css" />
   </head>
 
   <body>
     <section class="container">
-      <h1>Lorem ipsum dolor sit amet</h1>
+      <h1>Validação de CPF</h1>
+      <p>Insira o CPF para validação: (formato: 000.000.000-00)</p>
       <p>
-        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Repellendus
-        nisi explicabo saepe voluptatibus consequuntur et corporis maxime quos,
-        doloribus vitae voluptatum quisquam necessitatibus pariatur veritatis
-        exercitationem beatae officiis suscipit Ea!
+        <label for="cpf-texto">CPF:</label>
+        <input type="text" id="cpf-texto" name="cpf" />
       </p>
+      <p>
+        <button type="button" id="validar-cpf">Validar</button>
+        <button type="button" id="limpar-cpf">Limpar</button>
+      </p>
+      <p id="resultado"></p>
     </section>
 
     <script src="./assets/js/main.js"></script>
