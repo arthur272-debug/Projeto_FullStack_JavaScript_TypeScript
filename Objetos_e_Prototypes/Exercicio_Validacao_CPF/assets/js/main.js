@@ -4,9 +4,7 @@ const btnValidar = document.getElementById("validar-cpf");
 const btnLimpar = document.getElementById("limpar-cpf");
 const resultado = document.getElementById("resultado");
 
-// 10 9 8 7 6 5 4 3 2
-// 1  9 9 0 6 3 3 6 7 6 5
-//10+81+72+0+36+15+12+18+14
+
 
 btnValidar.addEventListener("click", () => {
   const inputCPF = document.getElementById("cpf-texto");
