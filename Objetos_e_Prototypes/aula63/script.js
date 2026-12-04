@@ -37,4 +37,12 @@ Cachorro.prototype.exibirInformacoes = function () {
 
 Cachorro.prototype.fazerSom = function () {
   console.log(`O ${this.especie} da raça ${this.raca} faz o som: ${this.som}`);
-}
+};
+
+const cachorro1 = new Cachorro(3, "Au Au", "Ração", "Labrador");
+cachorro1.exibirInformacoes();
+cachorro1.fazerSom();
+cachorro1.comerComida();
+
+const cachorro2 = new Cachorro(5, "Woof Woof", "Biscoitos", "Bulldog");
+cachorro2.exibirInformacoes();
