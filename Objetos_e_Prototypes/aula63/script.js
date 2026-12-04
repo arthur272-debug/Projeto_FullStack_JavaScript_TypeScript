@@ -22,3 +22,15 @@ Animal.prototype.exibirInformacoes = function () {
   console.log(`Comida: ${this.comida}`);
 };
 
+function Cachorro(idade, som, comida, raca) {
+  Animal.call(this, "Cachorro", idade, som, comida);
+  this.raca = raca;
+}
+
+Cachorro.prototype = Object.create(Animal.prototype);
+Cachorro.prototype.constructor = Cachorro;
+
+Cachorro.prototype.exibirInformacoes = function () {
+  Animal.prototype.exibirInformacoes.call(this);
+  console.log(`Raça: ${this.raca}`);
+};
