@@ -34,3 +34,7 @@ Cachorro.prototype.exibirInformacoes = function () {
   Animal.prototype.exibirInformacoes.call(this);
   console.log(`Raça: ${this.raca}`);
 };
+
+Cachorro.prototype.fazerSom = function () {
+  console.log(`O ${this.especie} da raça ${this.raca} faz o som: ${this.som}`);
+}
