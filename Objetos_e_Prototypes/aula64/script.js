@@ -1,4 +1,4 @@
-// Functions Factory e Prototypes
+// Factory Functions e Prototypes
 // Deixando os métodos de uma forma desacoplada
 
 const buzinar = {
